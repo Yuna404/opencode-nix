@@ -6,11 +6,11 @@
 
 let
   pname = "opencode-desktop";
-  version = "2.4.6";
+  version = "2.5.0";
 
   src = fetchurl {
     url = "https://github.com/anomalyco/opencode/releases/download/v${version}/opencode-desktop-linux-x86_64.AppImage";
-    hash = "sha256-AlSoadgxfWDxlc8WeLtQktnm4IOdVuEoewa+RGDrNTc=";
+    hash = "sha256-z9fegsAfnIDnOrCQ9Atni5Xh1agkqqM52LL58pbXmPM=";
   };
 
   extracted = appimageTools.extract { inherit pname version src; };
